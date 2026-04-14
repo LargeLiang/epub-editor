@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epub-editor"
+version = "0.1.0"
+description = "EPUB metadata extraction MVP with a desktop UI foundation"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+epub-editor = "epub_editor.cli:main"
+
+[tool.setuptools]
+packages = ["epub_editor"]
